@@ -1,0 +1,19 @@
+{
+  "name": "fetch-files",
+  "version": "1.0.0",
+  "description": "Asynchronous file fetcher using ES modules",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "node-fetch": "^3.3.2",
+    "fs-extra": "^11.1.1"
+  },
+  "keywords": ["fetch", "download", "async", "files"],
+  "author": "",
+  "license": "ISC",
+  "type": "module"
+}
+
